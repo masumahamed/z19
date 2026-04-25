@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Crystal UI Mobile</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="header-main" id="headerMain">
+                <div class="logo-wrapper" id="logoWrapper">
+                    <img src="https://via.placeholder.com/40" alt="Logo">
+                </div>
+                
+                <div class="search-capsule" id="searchCapsule">
+                    <i class="ri-search-2-line"></i>
+                    <input type="text" id="searchInput" placeholder="Search cars, parts, more...">
+                    <button id="closeSearch"><i class="ri-close-circle-fill"></i></button>
+                </div>
+
+                <div class="header-actions" id="headerActions">
+                    <button class="btn-icon" id="openSearch"><i class="ri-search-line"></i></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="viewport">
+        <div class="slider-wrapper">
+            <div class="slider-container" id="slider">
+                <div class="slide active"><img src="https://blog.bikroy.com/en/wp-content/uploads/2021/02/BMW-7-Series-745Le-xDrive.jpg"></div>
+                <div class="slide"><img src="https://blog.bikroy.com/en/wp-content/uploads/2021/02/Top-10-Expensive-Cars-in-Bangladesh-780x470.jpg"></div>
+                <div class="slide"><img src="https://blog.bikroy.com/en/wp-content/uploads/2018/09/Pupular-cars-Bangladesh-780x437.jpg"></div>
+                <div class="slide"><img src="https://garirbazar.s3.amazonaws.com/uploads/post/featured_image/79/kona.png"></div>
+                <div class="slide"><img src="https://autogiz.com/product_images/webp/Dongfeng-Nammi-01-EV-2025.webp"></div>
+
+                <div class="nav-arrows">
+                    <button class="arrow-btn" onclick="moveSlide(-1)">&#8249;</button>
+                    <button class="arrow-btn" onclick="moveSlide(1)">&#8250;</button>
+                </div>
+
+                <div class="glass-dock-container">
+                    <div class="glass-dock">
+                        <span class="dot active" onclick="currentSlide(0)"></span>
+                        <span class="dot" onclick="currentSlide(1)"></span>
+                        <span class="dot" onclick="currentSlide(2)"></span>
+                        <span class="dot" onclick="currentSlide(3)"></span>
+                        <span class="dot" onclick="currentSlide(4)"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="ultimate-container">
+            <a href="#" class="mega-card" data-color="#00d4ff">
+                <div class="border-shine"></div>
+                <div class="noise-layer"></div>
+                <div class="glow-follow"></div>
+                
+                <div class="inner-content">
+                    <div class="magnetic-icon">
+                        <div class="ring-spinner"></div>
+                        <div class="brand-logos">
+                            <i class="fa-solid fa-car active"></i>
+                            <i class="fa-solid fa-truck-pickup"></i>
+                            <i class="fa-solid fa-van-shuttle"></i>
+                            <i class="fa-solid fa-motorcycle"></i>
+                        </div>
+                    </div>
+
+                    <div class="glass-pipe"></div>
+                    <h2 class="brand-title">Find Your Perfect Car</h2>
+                </div>
+            </a>
+        </div>
+    </main>
+
+    <nav class="island-nav">
+        <div class="nav-blob" id="navBlob"></div>
+        <div class="nav-link active" onclick="navigate(this, 0)">
+            <i class="ri-home-6-fill"></i>
+            <span class="nav-text">Home</span>
+        </div>
+        <div class="nav-link" onclick="navigate(this, 1)">
+            <i class="ri-steering-fill"></i>
+            <span class="nav-text">Cars</span>
+        </div>
+        <div class="nav-link" onclick="navigate(this, 2)">
+            <i class="ri-user-settings-fill"></i>
+            <span class="nav-text">Settings</span>
+        </div>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
